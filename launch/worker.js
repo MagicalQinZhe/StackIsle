@@ -4,7 +4,8 @@
 const cacheName = 'stackisle-launch-v1';
 const files = [self.registration.scope, new URL('launch.js', self.registration.scope).href];
 self.addEventListener('install', event => {
-  event.waitUntil(caches.open(cacheName).then(cache => cache.addAll(files)).then(() => self.skipWaiting()));
+  const requests = files.map(url => new Request(url, { cache: 'reload' }));
+  event.waitUntil(caches.open(cacheName).then(cache => cache.addAll(requests)).then(() => self.skipWaiting()));
 });
 self.addEventListener('activate', event => event.waitUntil(self.clients.claim()));
 self.addEventListener('fetch', event => {

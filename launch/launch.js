@@ -38,7 +38,16 @@ function parseFragment(fragment) {
   }
 }
 
+let standaloneTarget;
+let lastAttempt = 0;
+function openApp(url) {
+  if (document.visibilityState === 'hidden') return;
+  lastAttempt = Date.now();
+  location.replace(url);
+}
+
 function showPage() {
+  standaloneTarget = null;
   const app = parseFragment(location.hash.slice(1));
   const hint = document.querySelector('#hint');
   const link = document.querySelector('a');
@@ -70,11 +79,21 @@ function showPage() {
     list.children[1].textContent = add;
   } else {
     // A browser may require a tap. Leave the ordinary link visible in that case.
-    location.replace(app.url);
+    if (navigator.standalone || window.matchMedia('(display-mode: standalone)').matches) {
+      standaloneTarget = app.url;
+    }
+    openApp(app.url);
   }
 }
 
 window.addEventListener('hashchange', showPage);
+// Tapping a running Home Screen web app resumes its existing document.
+// Never redirect when returning to an ordinary Safari tab or the setup screen.
+document.addEventListener('visibilitychange', () => {
+  if (standaloneTarget && document.visibilityState === 'visible' && Date.now() - lastAttempt > 1500) {
+    openApp(standaloneTarget);
+  }
+});
 showPage();
 // Best effort only. With an empty cache (including a new standalone web app)
 // GitHub Pages serves exactly the same launch path over HTTPS.
