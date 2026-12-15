@@ -1,7 +1,7 @@
 'use strict';
 
 // Static page only. Do not add analytics, remote fonts, or third-party scripts.
-// The setup fragment stays in the browser and is replaced before bookmarking.
+// Only the ID and a display label survive setup. Neither is sent to the server.
 const copy = {
   en: ['StackIsle', 'Open StackIsle', 'Tap Share in Safari and choose Add to Home Screen.', 'Check the name and icon, then tap Add.', 'If nothing happens, tap below to open the app.', 'To add an icon, open an app in StackIsle and choose More → Add to Home Screen.'],
   'zh-Hans': ['栈屿', '打开栈屿', '轻点 Safari 的「共享」，选择「添加到主屏幕」。', '确认名称和图标，轻点「添加」。', '如果没有自动打开，请轻点下方按钮。', '请在栈屿中打开沙箱应用，选择「更多 → 添加到主屏幕」。'],
@@ -20,34 +20,43 @@ document.documentElement.lang = copy[language] ? language : 'en';
 function parseFragment(fragment) {
   const fields = fragment.split('.');
   const setup = fields.length === 4 && fields[0] === 'add';
-  if (!setup && fields.length !== 1) return null;
+  if (!setup && fields.length > 2) return null;
   const id = fields[setup ? 1 : 0];
   if (!/^[a-f0-9]{8}-[a-f0-9]{4}-[a-f0-9]{4}-[a-f0-9]{4}-[a-f0-9]{12}$/.test(id)) return null;
   // Neither the scheme nor the destination can be supplied by the visitor.
   const url = 'zinqhe.stackisle.sandbox://app/' + id;
-  if (!setup) return { id, url };
-  const [, , title, png] = fields;
-  if (title.length > 1368 || png.length > 349528 || !png.startsWith('iVBORw0KGgo')) return null;
+  if (fields.length === 1) return { id, url }; // Original bookmarks have no label.
+  const title = fields[setup ? 2 : 1];
+  if (title.length > 1368 || !/^[A-Za-z0-9+/]+={0,2}$/.test(title)) return null;
   try {
     const bytes = Uint8Array.from(atob(title), c => c.charCodeAt(0));
     const name = new TextDecoder('utf-8', {fatal: true}).decode(bytes).trim();
-    if (!name || !/^[A-Za-z0-9+/]+={0,2}$/.test(png) || atob(png).length > 262144) return null;
-    return { id, url, name, icon: 'data:image/png;base64,' + png };
+    if (!name || bytes.length > 1024) return null;
+    if (!setup) return { id, url, name };
+    const png = fields[3];
+    if (png.length > 349528 || !png.startsWith('iVBORw0KGgo') ||
+        !/^[A-Za-z0-9+/]+={0,2}$/.test(png) || atob(png).length > 262144) return null;
+    return { id, url, name, bookmark: '#' + id + '.' + title, icon: 'data:image/png;base64,' + png };
   } catch {
     return null;
   }
 }
 
 let standaloneTarget;
+let pendingTarget;
 let lastAttempt = 0;
 function openApp(url) {
-  if (document.visibilityState === 'hidden') return;
+  if (document.visibilityState === 'hidden') {
+    pendingTarget = url;
+    return;
+  }
+  pendingTarget = null;
   lastAttempt = Date.now();
   location.replace(url);
 }
 
 function showPage() {
-  standaloneTarget = null;
+  standaloneTarget = pendingTarget = null;
   const app = parseFragment(location.hash.slice(1));
   const hint = document.querySelector('#hint');
   const link = document.querySelector('a');
@@ -59,17 +68,18 @@ function showPage() {
   document.querySelector('#logo').toggleAttribute('hidden', setup);
   icon.hidden = list.hidden = !setup;
   link.hidden = !app;
-  title.textContent = document.title = app?.name || brand;
+  title.textContent = setup ? app.name : brand;
+  document.title = app?.name || brand;
   hint.textContent = !app ? invalid : setup ? brand : retry;
   if (!app) {
     link.removeAttribute('href');
     return;
   }
-  link.textContent = open;
+  link.textContent = app.name ? open + ' · ' + app.name : open;
   link.href = app.url;
   link.className = setup ? '' : 'primary';
   if (setup) {
-    history.replaceState(null, '', '#' + app.id);
+    history.replaceState(null, '', app.bookmark);
     const artwork = document.createElement('link');
     artwork.rel = 'apple-touch-icon';
     artwork.setAttribute('sizes', '180x180');
@@ -90,9 +100,9 @@ window.addEventListener('hashchange', showPage);
 // Tapping a running Home Screen web app resumes its existing document.
 // Never redirect when returning to an ordinary Safari tab or the setup screen.
 document.addEventListener('visibilitychange', () => {
-  if (standaloneTarget && document.visibilityState === 'visible' && Date.now() - lastAttempt > 1500) {
-    openApp(standaloneTarget);
-  }
+  if (document.visibilityState !== 'visible') return;
+  if (pendingTarget) openApp(pendingTarget);
+  else if (standaloneTarget && Date.now() - lastAttempt > 1500) openApp(standaloneTarget);
 });
 showPage();
 // Best effort only. With an empty cache (including a new standalone web app)
