@@ -21,11 +21,7 @@ h1,h2{line-height:1.28;text-wrap:balance}
 h1{font-size:clamp(1.9rem,6vw,2.5rem);letter-spacing:-.025em;margin:0}
 h2{font-size:1.24rem;margin:2rem 0 .65rem}
 p{margin:.65rem 0}
-.meta{color:var(--sub);font-size:.92rem}
-.meta time{display:inline-block}
 .summary{background:var(--tint);padding:1.12rem 1.25rem;margin:1.5rem 0;border-radius:1rem}
-ul{padding-left:1.3rem;margin:.65rem 0}
-li+li{margin-top:.8rem}
 :lang(zh-Hans){line-break:strict}
 article:lang(zh-Hans){line-height:1.85}
 article+nav{margin-top:2rem;border-top:1px solid var(--line)}
@@ -36,72 +32,36 @@ article+nav{margin-top:2rem;border-top:1px solid var(--line)}
 <nav id="en" aria-label="Language and support"><a href="./">StackIsle</a><a href="#zh" lang="zh-Hans">简体中文</a><a href="./">Support</a></nav>
 <article aria-labelledby="policy-en">
 <h1 id="policy-en">StackIsle Privacy Policy</h1>
-<p class="meta">StackIsle 1.8.6 · iOS and iPadOS · <time datetime="2026-12-17">Updated December 17, 2026</time></p>
-<p class="summary">You can use the local workspace without a StackIsle account. Running locally still lets you connect to external services. When you ask an AI model to work on a project, the provider you choose can receive project content and tool results along with your message.</p>
-<h2>Your workspace and AI services</h2>
-<p>Local chats, projects, generated files, settings and engine logs are stored on your device. If you connect to a remote host, its operator can process and store the conversations, files, commands and results handled there. StackIsle 1.8.6 on iOS does not route these sessions through the DSH Remote relay at dsh.r2049.cn.</p>
-<p>Depending on your settings, requests go to OpenAI, Anthropic, Google Gemini, DeepSeek or another endpoint you configure. Account checks and model discovery can contact a service before you send a message. Credentials authenticate requests to that service. Providers can associate activity with your account or API key and receive network details such as your IP address.</p>
-<p>To answer, run tools or generate a conversation title, a model may receive your message, relevant history, file excerpts, images, code, screenshots and tool results. A tool can return information from your workspace even if you did not attach a file. Image or video generation sends the prompt and any reference material to the selected generation service, which may differ from the chat provider.</p>
-<h2>Companion Room and widgets</h2>
-<p>Your companion has a separate conversation. Its model can use its persona and relevant context from other projects and chats on the same host. If you enable memory, the companion can save notes in its workspace and use them in later requests. You can view, edit or delete notes in Companion Memory. Turning memory off stops automatic recording and leaves existing notes and chat history in place.</p>
-<p>Widgets use local storage shared with the app for names, artwork, state and shortcuts. People who can see your screen may see this information. Creating a Home Screen icon can open a temporary page on your device and a launch page hosted on GitHub Pages. GitHub receives normal web request details. The app name and launch identifier in the URL fragment stay in the browser during that request and may be visible if you share the link.</p>
-<h2>Voice, photos and device tools</h2>
-<p>iOS asks for permission for protected resources. The information a tool returns can become part of the conversation on the current host and be sent to the selected model to complete your task.</p>
-<ul>
-<li><strong>Voice.</strong> Dictation uses the selected speech service. System recognition runs on device when available and may use Apple’s servers. Automatic mode can use a configured provider or API key before falling back to system speech. Sending original audio gives the model the recording, including background sounds. Cloud read-aloud sends the text to the voice provider. Depending on the feature, providers include OpenAI, Google Gemini, DeepSeek, Xiaomi MiMo, SiliconFlow and Alibaba Cloud, or a custom service.</li>
-<li><strong>Photos and camera.</strong> Capturing or selecting media lets you attach it, extract text or use it in a project. Media or extracted text used in an AI request can go to that service.</li>
-<li><strong>Contacts and reminders.</strong> Tools can look up matching contacts or create a contact with the name, phone number or email you supply. They can read or create reminders with titles, dates and completion status. Granting access alone does not upload your address book.</li>
-<li><strong>Location.</strong> A requested location lookup can return coordinates, including precise coordinates if enabled. A separate background task option can use location updates to keep work running. That option does not save or forward the coordinates.</li>
-<li><strong>Other devices.</strong> A workspace app can request access to nearby devices, motion or NFC for a feature you use. Check its behavior before running code that can access the network.</li>
-</ul>
-<h2>GitHub and other connections</h2>
-<p>If you link GitHub, GitHub handles sign-in and receives authorization requests. StackIsle stores the access token in the iOS Keychain and uses your GitHub account ID and login to identify the connection. You can limit access to public repositories during sign-in. GitHub receives the repository names, files, commits, pull requests, issues or checks involved in the actions you request. Visibility follows repository settings. Code and results used as AI context can also go to your model provider.</p>
-<p>Search services receive search queries. Websites, external resources, package registries, plugins and services called by workspace apps receive the requests made to them, including network information and any content sent. They follow their own privacy policies.</p>
-<h2>Diagnostics and sharing</h2>
-<p>StackIsle does not sell your personal data or track you for advertising. This iOS release does not send usage statistics or host shared conversations at go.dshtui.com. It does not separately upload chat logs to DeepSeek for diagnostics. Selecting DeepSeek for a task still sends it the data required for that task.</p>
-<p>Engine logs can include device details, file paths and error messages. When you export logs or share a conversation, screenshot or file, the app or recipient you choose receives the shared content. Review it for private data and credentials first.</p>
-<h2>Control, retention and deletion</h2>
-<ul>
-<li>Review model consent in StackIsle settings and permissions in iOS Settings. Delete saved chats, notes and project files separately. Local data generally stays until deleted. Device backups may retain copies.</li>
-<li>Remove credentials in the app and revoke keys with the provider. Disabling the GitHub plugin keeps the link. Unlinking removes the local token. To revoke access at GitHub, use <a href="https://github.com/settings/applications">GitHub application settings</a>.</li>
-<li>Deleting the app removes its local app container. Keychain items, backups, remote copies and repository changes can remain. Contact the relevant provider or host operator about retention or deletion of data it received.</li>
-</ul>
-<p>For privacy questions or deletion requests, contact MagicalQinZhe via <a href="https://github.com/MagicalQinZhe/StackIsle/issues">StackIsle support on GitHub</a>. Issues are public. Describe only the kind of request and keep personal information, logs and keys out of your post.</p>
+<p class="summary">Your local chats, files and projects are stored on your device. When you use AI, the model provider you choose processes your conversation to answer your questions and carry out your requests.</p>
+<p>StackIsle doesn’t automatically send usage statistics, chat histories or diagnostic logs to its developer. We don’t sell your personal information or use it to track you for advertising.</p>
+<h2>Conversations and projects</h2>
+<p>To complete a task, the model may need more than your latest message. For example, if you ask your companion to summarize a project, it may read related chats and files and send relevant excerpts to the model. Requests can also include attachments, saved memories and tool results.</p>
+<h2>Device permissions</h2>
+<p>Features that use your microphone, camera, photos, contacts, reminders or location require your permission. If you ask AI to find a contact or check your location, the result may be sent to the model. This can include your precise location if you allow it.</p>
+<h2>Services you connect to</h2>
+<p>Cloud services for dictation, read-aloud and image or video generation receive the audio, text or images needed for your request. If you send a recording directly to a model, it receives the original audio, including any background sounds.</p>
+<p>A remote host can store the conversations and files you work with there. When you push code, your repository provider stores what you submit. Each service’s privacy policy governs how it handles your data and how long it keeps it.</p>
+<h2>Your choices</h2>
+<p>Local chats and files stay on your device until you delete them. You can review, edit or delete your companion’s memories and turn off automatic memory saving.</p>
+<p>You can change permissions or disconnect a service in settings. Deleting local data doesn’t remove copies held by a provider. Please contact the provider to request deletion.</p>
+<p>For privacy questions or requests, please contact us through <a href="./">StackIsle support</a>.</p>
 </article>
 <nav id="zh" lang="zh-Hans" aria-label="语言和支持"><a href="./">栈屿</a><a href="#en" lang="en">English</a><a href="./">使用帮助</a></nav>
 <article lang="zh-Hans" aria-labelledby="policy-zh">
 <h1 id="policy-zh">栈屿隐私政策</h1>
-<p class="meta">栈屿 1.8.6 · iOS 与 iPadOS · <time datetime="2026-12-17">更新于 2026 年 12 月 17 日</time></p>
-<p class="summary">使用本地工作区无需注册栈屿账号。即使工作区在本机，使用 AI 或联网功能仍会向外部服务发送数据。请 AI 处理项目时，你选择的模型服务商除了收到消息，还可能收到相关项目内容和工具执行结果。</p>
-<h2>工作区与 AI 服务</h2>
-<p>本地对话、项目、生成的文件、设置和引擎日志保存在设备上。如果连接了远程主机，该主机的运营者可以处理和保存经由它执行的对话、文件、命令和结果。栈屿 iOS 版 1.8.6 不通过 dsh.r2049.cn 的 DSH Remote 中继转发这些会话。</p>
-<p>请求会根据你的配置发送给 OpenAI、Anthropic、Google Gemini、DeepSeek 或你指定的其他服务。验证账号和获取模型列表时，即使尚未发出消息，也可能访问相应服务。账号凭据或 API 密钥用于向该服务验证身份。服务商可将请求与你的账号或密钥关联，也能收到 IP 地址等网络信息。</p>
-<p>为回答问题、调用工具或生成对话标题，模型可能收到你的消息、相关对话历史、文件片段、图片、代码、截图和工具结果。即使没有手动添加附件，工具也可能从工作区读取任务所需的信息。生成图片或视频时，提示词及参考素材会发送给所选的生成服务，该服务可能与聊天模型来自不同的服务商。</p>
-<h2>伙伴小屋与小组件</h2>
-<p>伙伴使用独立会话。伙伴模型可以使用人设，以及同一主机上其他项目和对话中与任务相关的内容。开启记忆后，伙伴可在自己的工作目录中保存笔记，并在之后的请求中使用。你可以在「伙伴记忆」中查看、编辑或删除笔记。关闭记忆会停止自动写入，已有笔记和聊天记录仍会保留。</p>
-<p>小组件通过本机共享存储读取名称、形象、小屋背景、状态和快捷入口。能看到屏幕的人也可能看到这些信息。添加主屏幕图标时，浏览器可能打开本机临时页面和托管在 GitHub Pages 上的启动页。GitHub 会收到常规网页请求信息。链接中井号后面的应用名称和启动标识由浏览器在本机处理，加载页面时不会随该请求发送给 GitHub，但分享完整链接可能让他人看到这些信息。</p>
-<h2>语音、照片与设备工具</h2>
-<p>访问受保护的设备资源需要 iOS 授权。为完成任务，工具返回的信息可能进入当前主机上的会话，并发送给所选模型。</p>
-<ul>
-<li><strong>语音。</strong>语音转写使用所选的识别服务。系统识别在可用时使用设备端处理，也可能使用 Apple 的服务器。自动模式可优先使用已配置的渠道或 API 密钥，再使用系统语音服务。选择发送原声时，模型会收到录音，包括背景声。云端朗读会把待朗读的文字发给语音服务商。根据具体功能，服务商可能包括 OpenAI、Google Gemini、DeepSeek、小米 MiMo、硅基流动、阿里云或你指定的其他服务。</li>
-<li><strong>照片与相机。</strong>你可以拍摄或选择素材，用作附件、识别文字或处理项目。用于 AI 请求的素材或识别结果可能发送给对应服务。</li>
-<li><strong>联系人与提醒事项。</strong>工具可查找匹配的联系人，或用你提供的姓名、电话、邮箱创建联系人。也可读取或创建提醒事项，涉及标题、日期和完成状态。仅授予权限不会上传整本通讯录。</li>
-<li><strong>位置。</strong>请求查询位置时，工具可返回坐标。若已允许精确定位，结果可能包含精确坐标。另有后台任务保活选项可利用定位更新维持任务运行，该选项本身不会保存或转发坐标。</li>
-<li><strong>其他设备能力。</strong>工作区应用可根据你使用的功能申请访问附近设备、运动传感器或 NFC。运行可联网的代码前，请先了解它会如何处理数据。</li>
-</ul>
-<h2>GitHub 与其他网络连接</h2>
-<p>绑定 GitHub 时，GitHub 负责登录并接收授权请求。栈屿将访问令牌保存在 iOS 钥匙串，用 GitHub 账号 ID 和用户名标识绑定关系。登录时可将权限限制为公开仓库。根据你要求执行的操作，GitHub 会收到有关仓库名称、文件、提交、拉取请求、议题或检查结果的请求及相关内容。内容可见范围取决于仓库设置。作为 AI 上下文的代码和操作结果也可能发送给模型服务商。</p>
-<p>搜索服务会收到搜索词。访问的网站、外部资源服务、软件包仓库、插件和工作区应用调用的服务会收到发往它们的请求，包括网络信息和请求携带的内容。这些服务按各自的隐私政策处理数据。</p>
-<h2>诊断与分享</h2>
-<p>栈屿不出售你的个人数据，也不为广告跟踪你。本版 iOS 应用不向 go.dshtui.com 发送使用统计或在该站托管会话分享内容，也不会另行向 DeepSeek 上传会话日志用于诊断。若你选择使用 DeepSeek，完成任务所需的数据仍会发送给它。</p>
-<p>引擎日志可能包含设备信息、文件路径和错误信息。导出日志或分享对话、截图、文件时，你选择的应用或收件人会收到所分享的内容。发送前请检查是否包含隐私信息或密钥。</p>
-<h2>数据管理、保留与删除</h2>
-<ul>
-<li>你可以在栈屿设置中管理模型授权，在 iOS 设置中管理设备权限。对话、记忆笔记和项目文件可分别删除。本地数据通常保留到你删除为止，设备备份可能保留副本。</li>
-<li>你可以在应用中移除凭据，并在服务商处撤销密钥。关闭 GitHub 插件会保留绑定，解绑会删除本机令牌。如需撤销 GitHub 端授权，请前往 <a href="https://github.com/settings/applications">GitHub 应用设置</a>。</li>
-<li>删除应用会移除本机应用容器。钥匙串项目、备份、远程副本及已提交到仓库的改动仍可能保留。有关第三方服务或远程主机收到的数据，请联系相应服务商或主机运营者了解保留期限或申请删除。</li>
-</ul>
-<p>如有隐私问题或删除请求，请通过 <a href="https://github.com/MagicalQinZhe/StackIsle/issues">栈屿 GitHub 支持页面</a>联系开发者 MagicalQinZhe。该页面公开可见，请只说明请求类型，不要公开个人信息、日志或密钥。</p>
+<p class="summary">本地对话、文件和项目保存在你的设备上。使用 AI 时，你选择的模型服务商会处理会话内容，为你解答问题、完成任务。</p>
+<p>栈屿不会自动向开发者上报使用统计、聊天记录或诊断日志。我们不会出售你的个人信息，也不会用这些信息进行广告追踪。</p>
+<h2>对话与项目</h2>
+<p>当你请伙伴梳理项目进度时，伙伴可能会查阅以往的对话和项目文件，把相关片段发给模型。根据任务需要，模型也可能收到你添加的附件、伙伴记忆或工具返回的结果。</p>
+<h2>设备权限</h2>
+<p>栈屿会在需要使用麦克风、相机、照片、通讯录、提醒事项或定位功能时请求你的授权。如果你请 AI 查找联系人或查询位置，模型可能会收到查询结果，包括你允许共享的精确位置。</p>
+<h2>你选择的服务</h2>
+<p>当你使用云端服务转写语音、朗读文字或生成图片和视频时，服务商会收到完成请求所需的录音、文字或图片。如果你选择直接发送原声，模型会收到原始录音，其中可能包含背景声。</p>
+<p>连接远程主机后，你在这台主机上处理的对话和文件可能会保存在那里。你推送到代码仓库的内容由仓库服务商保存。你可以查阅相应服务的隐私政策，了解数据的用途和保留期限。</p>
+<h2>管理你的数据</h2>
+<p>本地对话和文件会保留到你删除它们为止。你可以随时查看、修改或删除伙伴记忆，也可以关闭记忆功能。</p>
+<p>你可以在设置中撤销权限或断开服务连接。删除本地数据不会同时删除服务商保留的副本。如需删除这些副本，请联系相应的服务商。</p>
+<p>如果你有隐私方面的问题或请求，欢迎通过<a href="./">栈屿帮助页面</a>联系我们。</p>
 </article>
 <nav lang="zh-Hans" aria-label="返回顶部"><a href="./">栈屿</a><a href="#en" lang="en">English</a><a href="#zh">回到中文开头</a></nav>
 </main>
