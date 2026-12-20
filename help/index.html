@@ -1,0 +1,225 @@
+<!doctype html>
+<html lang="zh-Hans">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>栈屿使用指南 · StackIsle 帮助中心</title>
+<meta name="description" content="向伙伴提问，管理项目，在手机上做出第一个应用。 用图文步骤学习工作区、沙箱、伙伴小屋、Siri、小组件和审批。">
+<link rel="canonical" href="https://magicalqinzhe.github.io/StackIsle/help/">
+<link rel="alternate" hreflang="zh-Hans" href="https://magicalqinzhe.github.io/StackIsle/help/">
+<link rel="alternate" hreflang="en" href="https://magicalqinzhe.github.io/StackIsle/help/en/">
+<link rel="icon" href="img/logo.webp">
+<link rel="stylesheet" href="style.css">
+<script src="guide.js" defer></script>
+</head>
+<body id="top">
+<a class="skip" href="#connect">跳到使用步骤</a>
+<header><div class="bar frame">
+<a href="../#zh" class="brand"><img width="36" height="36" src="img/logo.webp" alt="">StackIsle <span>帮助中心</span></a>
+<nav><a id="lang" href="en/" lang="en"><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M2 5h12m-6-3v3M5 8q2 6 7 8M12 5Q10 13 2 17m10 4 5-13 5 13m-8-4h6"/></svg>English</a>
+<a href="#support" class="support">获取支持<svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="m6 9 6 6 6-6"/></svg></a></nav>
+</div></header>
+<div class="hero"><div class="frame">
+<img class="mascot" src="img/isla.webp" alt="" fetchpriority="high">
+<h1>栈屿使用指南</h1>
+<p>向伙伴提问，管理项目，在手机上做出第一个应用。</p>
+<div class="find" hidden>
+<form role="search"><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M18 10.5a7.5 7.5 0 1 0-15 0 7.5 7.5 0 0 0 15 0Zm-2.2 5.3L21 21"/></svg><input type="search" aria-label="搜索教程和常见问题" id="query" placeholder="搜索教程和常见问题" autocomplete="off" aria-controls="results" maxlength="80"><kbd>/</kbd></form>
+<div id="results" hidden></div><span id="count" class="visually" role="status"></span>
+</div>
+<div class="popular"><a href="#connect">连接模型</a><a href="#create">做第一个应用</a><a href="#voice">实时通话</a></div>
+</div></div>
+<div class="layout frame">
+<div class="rail">
+<button class="menu" aria-expanded="false" aria-controls="toc"><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M8 5h13M8 12h13M8 19h13M3 5h.6M3 12h.6M3 19h.6"/></svg>目录<span></span><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="m6 9 6 6 6-6"/></svg></button>
+<nav id="toc" aria-label="目录"><strong>快速入门</strong>
+<a href="#connect"><b>01</b>连接模型</a>
+<a href="#workspace"><b>02</b>工作区与对话</a>
+<a href="#create"><b>03</b>做第一个应用</a>
+<a href="#sandbox"><b>04</b>沙箱桌面</a>
+<strong>个人助理</strong>
+<a href="#companion"><b>05</b>伙伴小屋与记忆</a>
+<a href="#voice"><b>06</b>语音与实时通话</a>
+<a href="#siri"><b>07</b>Siri 与锁屏</a>
+<strong>设置与帮助</strong>
+<a href="#permissions"><b>08</b>权限与审批</a>
+<a href="#widgets"><b>09</b>桌面小组件</a>
+<a href="#faq"><b>10</b>常见问题</a></nav>
+</div>
+<main>
+<section id="connect" data-keywords="开始 新手 账号 登录 密钥 API Key ChatGPT Claude Code DeepSeek Gemini provider setup sign in getting started" aria-labelledby="h-connect">
+<h2 id="h-connect"><span>01</span>连接第一个模型<a href="#connect" aria-label="连接第一个模型" class="anchor"><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M10 14a5 5 0 0 0 7 0l3-3a5 5 0 0 0-7-7l-2 2m3 4a5 5 0 0 0-7 0l-3 3a5 5 0 0 0 7 7l2-2"/></svg></a></h2>
+<p class="intro">先从 <a href="https://apps.apple.com/app/id6841037672">App Store</a> 安装栈屿。使用已有的模型服务时，去服务商的开发者平台创建 API Key，或使用渠道页面提供的登录方式。</p>
+<div class="lesson"><div><ol><li><h3>打开侧边栏</h3><p>点对话页左上角的菜单，确认左下角「本机」显示「运行中」。再点右下角的齿轮，进入 <strong>设置 → 模型</strong>。</p></li>
+<li><h3>接入渠道</h3><p>选择你的服务商。以 Gemini 为例，在 <strong>API Key</strong> 栏粘贴密钥，点 <strong>保存</strong>。如果还要选择模型，勾选账号可用的型号。</p></li>
+<li><h3>发一条测试消息</h3><p>回到 <strong>新对话</strong>，点 <strong>选择模型</strong>，选刚接入的型号。发送「你好，请只回复收到」。看到回复，就可以开始了。</p></li></ol><aside class="tip"><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12a9 9 0 1 1-18 0 9 9 0 0 1 18 0ZM12 11v5m0-9v.4"/></svg><p>密钥只填在渠道设置里，别发到聊天或公开截图中。模型服务可能另行计费，聊天订阅不一定包含 API 用量。</p></aside></div><div class="gallery" aria-label="操作截图" role="group">
+<div class="slides"><figure>
+<a class="shot" href="img/drawer-zh.webp" aria-label="放大查看 · 侧边栏右下角的齿轮可打开设置"><img decoding="async" loading="lazy" src="img/drawer-zh.webp" alt="侧边栏右下角的齿轮可打开设置"><span><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M18 10.5a7.5 7.5 0 1 0-15 0 7.5 7.5 0 0 0 15 0Zm-2.2 5.3L21 21M7.5 10.5h6m-3-3v6"/></svg></span></a>
+<figcaption>侧边栏右下角的齿轮可打开设置</figcaption>
+</figure><figure>
+<a class="shot" href="img/settings-zh.webp" aria-label="放大查看 · 在设置的 AI 分组中点「模型」"><img decoding="async" loading="lazy" src="img/settings-zh.webp" alt="在设置的 AI 分组中点「模型」"><span><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M18 10.5a7.5 7.5 0 1 0-15 0 7.5 7.5 0 0 0 15 0Zm-2.2 5.3L21 21M7.5 10.5h6m-3-3v6"/></svg></span></a>
+<figcaption>在设置的 AI 分组中点「模型」</figcaption>
+</figure><figure>
+<a class="shot" href="img/models-zh.webp" aria-label="放大查看 · 按你的账号选择官方渠道或自定义渠道"><img decoding="async" loading="lazy" src="img/models-zh.webp" alt="按你的账号选择官方渠道或自定义渠道"><span><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M18 10.5a7.5 7.5 0 1 0-15 0 7.5 7.5 0 0 0 15 0Zm-2.2 5.3L21 21M7.5 10.5h6m-3-3v6"/></svg></span></a>
+<figcaption>按你的账号选择官方渠道或自定义渠道</figcaption>
+</figure><figure>
+<a class="shot" href="img/key-zh.webp" aria-label="放大查看 · 只在渠道配置页粘贴密钥"><img decoding="async" loading="lazy" src="img/key-zh.webp" alt="只在渠道配置页粘贴密钥"><span><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M18 10.5a7.5 7.5 0 1 0-15 0 7.5 7.5 0 0 0 15 0Zm-2.2 5.3L21 21M7.5 10.5h6m-3-3v6"/></svg></span></a>
+<figcaption>只在渠道配置页粘贴密钥</figcaption>
+</figure></div>
+<div class="arrows" hidden><button type="button" aria-label="上一张" class="prev"><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="m15 6-6 6 6 6"/></svg></button><output aria-live="polite">1 / 4</output><button type="button" aria-label="下一张" class="next"><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="m9 6 6 6-6 6"/></svg></button></div></div></div>
+</section>
+<section id="workspace" data-keywords="文件夹 新建项目 新建对话 工作目录 folder directory new chat project packing list" aria-labelledby="h-workspace">
+<h2 id="h-workspace"><span>02</span>给项目建一个工作区<a href="#workspace" aria-label="给项目建一个工作区" class="anchor"><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M10 14a5 5 0 0 0 7 0l3-3a5 5 0 0 0-7-7l-2 2m3 4a5 5 0 0 0-7 0l-3 3a5 5 0 0 0 7 7l2-2"/></svg></a></h2>
+<p class="intro">工作区对应一个文件夹，对话记录你和 AI 讨论过的内容。一个项目可以有多段对话，共用一套文件。</p>
+<div class="lesson"><div><ol><li><h3>添加文件夹</h3><p>打开侧边栏，点 <strong>全部对话 → 添加工作区</strong>。已选过工作区时，点当前工作区的名字。</p></li>
+<li><h3>为旅行清单留一个位置</h3><p>进入 /workspace，点 <strong>新建文件夹</strong>，取名 packing-list。进入这个文件夹，点 <strong>添加</strong>。也可以直接选已有的项目目录。</p></li>
+<li><h3>在工作区里开始对话</h3><p>确认侧边栏已选中这个工作区，点 <strong>新对话</strong>。以后要接着做，选回这个工作区，打开原对话。</p></li></ol><aside class="tip"><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12a9 9 0 1 1-18 0 9 9 0 0 1 18 0ZM12 11v5m0-9v.4"/></svg><p>只想问问题？直接新建对话就行。移除工作区会把它从列表中移除，文件夹和原对话仍会保留。</p></aside></div><div class="gallery" aria-label="操作截图" role="group">
+<div class="slides"><figure>
+<a class="shot" href="img/workspaces-zh.webp" aria-label="放大查看 · 在工作区列表中切换项目或添加文件夹"><img decoding="async" loading="lazy" src="img/workspaces-zh.webp" alt="在工作区列表中切换项目或添加文件夹"><span><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M18 10.5a7.5 7.5 0 1 0-15 0 7.5 7.5 0 0 0 15 0Zm-2.2 5.3L21 21M7.5 10.5h6m-3-3v6"/></svg></span></a>
+<figcaption>在工作区列表中切换项目或添加文件夹</figcaption>
+</figure><figure>
+<a class="shot" href="img/drawer-zh.webp" aria-label="放大查看 · 用「新对话」开启另一段讨论"><img decoding="async" loading="lazy" src="img/drawer-zh.webp" alt="用「新对话」开启另一段讨论"><span><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M18 10.5a7.5 7.5 0 1 0-15 0 7.5 7.5 0 0 0 15 0Zm-2.2 5.3L21 21M7.5 10.5h6m-3-3v6"/></svg></span></a>
+<figcaption>用「新对话」开启另一段讨论</figcaption>
+</figure></div>
+<div class="arrows" hidden><button type="button" aria-label="上一张" class="prev"><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="m15 6-6 6 6 6"/></svg></button><output aria-live="polite">1 / 2</output><button type="button" aria-label="下一张" class="next"><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="m9 6 6 6-6 6"/></svg></button></div></div></div>
+</section>
+<section id="create" data-keywords="示例 新建应用 开发 图片 附件 预览 创建 prompt examples attach picture files preview build app" aria-labelledby="h-create">
+<h2 id="h-create"><span>03</span>做一个旅行清单<a href="#create" aria-label="做一个旅行清单" class="anchor"><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M10 14a5 5 0 0 0 7 0l3-3a5 5 0 0 0-7-7l-2 2m3 4a5 5 0 0 0-7 0l-3 3a5 5 0 0 0 7 7l2-2"/></svg></a></h2>
+<p class="intro">告诉栈屿要做什么、怎么用、怎样才算做好。下面两段话可以直接复制，分两次发送。</p>
+<div class="lesson"><div><ol><li><h3>发出第一条需求</h3><p>在刚才的对话中发送这段话。如果有喜欢的界面，可点输入框左边的 <strong>＋</strong> 添加参考图，先确认所选模型支持图片。</p><div class="sample"><p>做一个能在沙箱里运行的旅行清单，可以添加物品、勾选已带的物品，并显示还差几件。做好后发布到沙箱桌面，打开给我试用。</p><button type="button" class="copy" hidden><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M9 9h11v12H9zM15 6V3H4v12h2"/></svg><span>复制示例</span></button></div></li>
+<li><h3>试一下结果</h3><p>遇到<a href="#permissions">审批</a>时，先核对操作。应用打开后，添加「护照」和「充电线」，勾选「护照」，看看剩余数量是否变成 1。</p></li>
+<li><h3>在原对话里继续改</h3><p>告诉栈屿想改哪里、哪些内容要保留。改好后再检查刚才的两件物品。</p><div class="sample"><p>把已勾选的物品移到列表底部，保留我刚才添加的数据。检查横屏和竖屏布局，然后重新打开让我试用。</p><button type="button" class="copy" hidden><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M9 9h11v12H9zM15 6V3H4v12h2"/></svg><span>复制示例</span></button></div></li></ol></div><div class="gallery" aria-label="操作截图" role="group">
+<div class="slides"><figure>
+<a class="shot" href="img/draft-zh.webp" aria-label="放大查看 · 选好模型，检查需求，点蓝色箭头发送"><img decoding="async" loading="lazy" src="img/draft-zh.webp" alt="选好模型，检查需求，点蓝色箭头发送"><span><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M18 10.5a7.5 7.5 0 1 0-15 0 7.5 7.5 0 0 0 15 0Zm-2.2 5.3L21 21M7.5 10.5h6m-3-3v6"/></svg></span></a>
+<figcaption>选好模型，检查需求，点蓝色箭头发送</figcaption>
+</figure><figure>
+<a class="shot" href="img/inputs-zh.webp" aria-label="放大查看 · 在渠道的「输入类型」里查看图片和语音选项"><img decoding="async" loading="lazy" src="img/inputs-zh.webp" alt="在渠道的「输入类型」里查看图片和语音选项"><span><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M18 10.5a7.5 7.5 0 1 0-15 0 7.5 7.5 0 0 0 15 0Zm-2.2 5.3L21 21M7.5 10.5h6m-3-3v6"/></svg></span></a>
+<figcaption>在渠道的「输入类型」里查看图片和语音选项</figcaption>
+</figure></div>
+<div class="arrows" hidden><button type="button" aria-label="上一张" class="prev"><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="m15 6-6 6 6 6"/></svg></button><output aria-live="polite">1 / 2</output><button type="button" aria-label="下一张" class="next"><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="m9 6 6 6-6 6"/></svg></button></div></div></div>
+</section>
+<section id="sandbox" data-keywords="文件管理器 悬浮窗 查找 交给 Agent 分享截图 添加到主屏幕 shortcut Safari share screenshot debugging reopen home screen" aria-labelledby="h-sandbox">
+<h2 id="h-sandbox"><span>04</span>打开、调试和找回应用<a href="#sandbox" aria-label="打开、调试和找回应用" class="anchor"><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M10 14a5 5 0 0 0 7 0l3-3a5 5 0 0 0-7-7l-2 2m3 4a5 5 0 0 0-7 0l-3 3a5 5 0 0 0 7 7l2-2"/></svg></a></h2>
+<p class="intro">沙箱是栈屿里用来运行应用的独立环境。发布到沙箱桌面后，下次可以直接点图标打开。</p>
+<div class="lesson"><div><ol><li><h3>找到应用和源文件</h3><p>点屏幕边缘的小把手展开沙箱。到桌面点应用图标，或打开 <strong>文件</strong>，在 /workspace 下找项目。如果还没看到图标，在原对话里请栈屿「把旅行清单发布到沙箱桌面并打开」。</p></li>
+<li><h3>把沙箱交给 AI 调试</h3><p>重现问题，展开侧边工具栏，点 <strong>… → 交给 Agent</strong>。这会让 AI 控制沙箱。回到对话，说明如何重现问题。自己要操作时，在同一菜单点 <strong>接管沙箱</strong>。</p></li>
+<li><h3>加到 iPhone 主屏幕</h3><p>在要保留的应用里点 <strong>… → 添加到主屏幕</strong>，根据提示在 Safari 里点 <strong>分享 → 添加到主屏幕</strong>，再点 <strong>添加</strong>。</p></li></ol><aside class="tip"><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12a9 9 0 1 1-18 0 9 9 0 0 1 18 0ZM12 11v5m0-9v.4"/></svg><p>主屏幕图标是快捷入口，打开后仍由栈屿运行这个应用。发布到沙箱不会上架 App Store。</p></aside></div><div class="gallery" aria-label="操作截图" role="group">
+<div class="slides"><figure>
+<a class="shot" href="img/desktop.webp" aria-label="放大查看 · 沙箱桌面上有「文件」和已发布的应用"><img decoding="async" loading="lazy" src="img/desktop.webp" alt="沙箱桌面上有「文件」和已发布的应用"><span><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M18 10.5a7.5 7.5 0 1 0-15 0 7.5 7.5 0 0 0 15 0Zm-2.2 5.3L21 21M7.5 10.5h6m-3-3v6"/></svg></span></a>
+<figcaption>沙箱桌面上有「文件」和已发布的应用</figcaption>
+</figure><figure>
+<a class="shot" href="img/menu.webp" aria-label="放大查看 · 侧边菜单里的「交给 Agent」和「添加到主屏幕」"><img decoding="async" loading="lazy" src="img/menu.webp" alt="侧边菜单里的「交给 Agent」和「添加到主屏幕」"><span><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M18 10.5a7.5 7.5 0 1 0-15 0 7.5 7.5 0 0 0 15 0Zm-2.2 5.3L21 21M7.5 10.5h6m-3-3v6"/></svg></span></a>
+<figcaption>侧边菜单里的「交给 Agent」和「添加到主屏幕」</figcaption>
+</figure><figure>
+<a class="shot" href="img/safari.webp" aria-label="放大查看 · 按 Safari 页面提示添加快捷入口"><img decoding="async" loading="lazy" src="img/safari.webp" alt="按 Safari 页面提示添加快捷入口"><span><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M18 10.5a7.5 7.5 0 1 0-15 0 7.5 7.5 0 0 0 15 0Zm-2.2 5.3L21 21M7.5 10.5h6m-3-3v6"/></svg></span></a>
+<figcaption>按 Safari 页面提示添加快捷入口</figcaption>
+</figure></div>
+<div class="arrows" hidden><button type="button" aria-label="上一张" class="prev"><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="m15 6-6 6 6 6"/></svg></button><output aria-live="polite">1 / 3</output><button type="button" aria-label="下一张" class="next"><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="m9 6 6 6-6 6"/></svg></button></div></div></div>
+</section>
+<section id="companion" data-keywords="伙伴小屋 小屿 名字 人设 记忆 装扮小屋 生成形象 我的项目 重新认识 任务派发 assistant isla projects room persona memory restart" aria-labelledby="h-companion">
+<h2 id="h-companion"><span>05</span>让伙伴帮你跟进项目<a href="#companion" aria-label="让伙伴帮你跟进项目" class="anchor"><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M10 14a5 5 0 0 0 7 0l3-3a5 5 0 0 0-7-7l-2 2m3 4a5 5 0 0 0-7 0l-3 3a5 5 0 0 0 7 7l2-2"/></svg></a></h2>
+<p class="intro">在侧边栏点「小屿」或你给伙伴取的名字，进入伙伴小屋。小屋有自己的聊天记录，你可以在这里跨项目提问。</p>
+<div class="lesson"><div><ol><li><h3>问问项目进展</h3><p>在本机小屋，清空输入框，点右上角 <strong>… → 我的项目</strong>。它会填入一段草稿。改成你关心的问题，确认后发送。查到的项目和对话信息会交给所选模型处理。</p><div class="sample"><p>看看旅行清单最近做到了哪一步，列出还没完成的事。先别修改文件。</p><button type="button" class="copy" hidden><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M9 9h11v12H9zM15 6V3H4v12h2"/></svg><span>复制示例</span></button></div></li>
+<li><h3>管理长期记忆</h3><p>点 <strong>… → 伙伴记忆 → 自动记录记忆</strong>。开启后，告诉伙伴「我旅行通常只带一个背包」。稍后可在这里查看、修改或点 <strong>忘掉</strong> 删除。</p></li>
+<li><h3>换个形象或房间</h3><p>点 <strong>… → 选择伙伴</strong> 切换形象，或点 <strong>用 AI 创作</strong>，补充外观和性格后发送。点 <strong>装扮小屋</strong> 可换场景、移动摆件，最后点 <strong>保存</strong>。</p></li></ol><aside class="tip"><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12a9 9 0 1 1-18 0 9 9 0 0 1 18 0ZM12 11v5m0-9v.4"/></svg><p>自动记忆开启时，最近最多 12 条记忆会随消息发给所选模型。关闭后停止自动读写，保留已有条目。「重新认识」会开始新对话，长期记忆需单独管理。</p></aside></div><div class="gallery" aria-label="操作截图" role="group">
+<div class="slides"><figure>
+<a class="shot" href="img/room.webp" aria-label="放大查看 · 左上角查看聊天记录，右上角打电话或打开更多"><img decoding="async" loading="lazy" src="img/room.webp" alt="左上角查看聊天记录，右上角打电话或打开更多"><span><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M18 10.5a7.5 7.5 0 1 0-15 0 7.5 7.5 0 0 0 15 0Zm-2.2 5.3L21 21M7.5 10.5h6m-3-3v6"/></svg></span></a>
+<figcaption>左上角查看聊天记录，右上角打电话或打开更多</figcaption>
+</figure><figure>
+<a class="shot" href="img/edit.webp" aria-label="放大查看 · 在「装扮小屋」中调整场景和摆件"><img decoding="async" loading="lazy" src="img/edit.webp" alt="在「装扮小屋」中调整场景和摆件"><span><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M18 10.5a7.5 7.5 0 1 0-15 0 7.5 7.5 0 0 0 15 0Zm-2.2 5.3L21 21M7.5 10.5h6m-3-3v6"/></svg></span></a>
+<figcaption>在「装扮小屋」中调整场景和摆件</figcaption>
+</figure></div>
+<div class="arrows" hidden><button type="button" aria-label="上一张" class="prev"><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="m15 6-6 6 6 6"/></svg></button><output aria-live="polite">1 / 2</output><button type="button" aria-label="下一张" class="next"><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="m9 6 6 6-6 6"/></svg></button></div></div></div>
+</section>
+<section id="voice" data-keywords="麦克风 原声 转写 图片 声音 朗读 通话模型 主模型 电话 双工 实时语音 Gemini Live ChatGPT Realtime TTS voice audio transcription speech mic" aria-labelledby="h-voice">
+<h2 id="h-voice"><span>06</span>发语音，或打给伙伴<a href="#voice" aria-label="发语音，或打给伙伴" class="anchor"><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M10 14a5 5 0 0 0 7 0l3-3a5 5 0 0 0-7-7l-2 2m3 4a5 5 0 0 0-7 0l-3 3a5 5 0 0 0 7 7l2-2"/></svg></a></h2>
+<p class="intro">想在发送前改几个字，用麦克风。想把语气也传过去，用波形按钮。想连续聊天，点小屋右上角的电话。</p>
+<div class="lesson"><div><ol><li><h3>选择输入和朗读方式</h3><p>在 <strong>设置 → 语音</strong> 选择识别方式和 <strong>朗读的声音</strong>。若看不到波形按钮，在 <strong>设置 → 模型 → 相应渠道 → 输入类型</strong> 检查当前型号是否支持并已开启语音。原声会包含周围声音。</p></li>
+<li><h3>用主模型打电话</h3><p>在小屋点 <strong>… → 通话模型 → 使用主模型</strong>。主模型支持语音时会收到原声，否则先转写成文字。回复会用你选的声音逐句朗读。</p></li>
+<li><h3>想随时插话，使用单独模型</h3><p>在同一页点 <strong>使用单独模型</strong>，从可用的实时语音模型中选择。先在 ChatGPT 或 Gemini 官方渠道填好有权限的 API Key。普通聊天继续用主模型。</p></li>
+<li><h3>接通与挂断</h3><p>点小屋的电话，允许使用麦克风，听到「我在听」后开口。结束时点红色挂断按钮。要停止已派发的任务，请到对应对话确认或停止。</p></li></ol><aside class="tip"><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12a9 9 0 1 1-18 0 9 9 0 0 1 18 0ZM12 11v5m0-9v.4"/></svg><p>实时通话会持续发送麦克风音频。主模型可根据近期转写处理任务、核对结果，可能产生额外用量。通话转写会保留在小屋。</p></aside></div><div class="gallery" aria-label="操作截图" role="group">
+<div class="slides"><figure>
+<a class="shot" href="img/call.webp" aria-label="放大查看 · 主模型通话沿用识别和朗读设置"><img decoding="async" loading="lazy" src="img/call.webp" alt="主模型通话沿用识别和朗读设置"><span><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M18 10.5a7.5 7.5 0 1 0-15 0 7.5 7.5 0 0 0 15 0Zm-2.2 5.3L21 21M7.5 10.5h6m-3-3v6"/></svg></span></a>
+<figcaption>主模型通话沿用识别和朗读设置</figcaption>
+</figure><figure>
+<a class="shot" href="img/live.webp" aria-label="放大查看 · 单独的实时模型可边听边说"><img decoding="async" loading="lazy" src="img/live.webp" alt="单独的实时模型可边听边说"><span><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M18 10.5a7.5 7.5 0 1 0-15 0 7.5 7.5 0 0 0 15 0Zm-2.2 5.3L21 21M7.5 10.5h6m-3-3v6"/></svg></span></a>
+<figcaption>单独的实时模型可边听边说</figcaption>
+</figure><figure>
+<a class="shot" href="img/voice-zh.webp" aria-label="放大查看 · 在「语音」中设置识别服务和朗读声音"><img decoding="async" loading="lazy" src="img/voice-zh.webp" alt="在「语音」中设置识别服务和朗读声音"><span><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M18 10.5a7.5 7.5 0 1 0-15 0 7.5 7.5 0 0 0 15 0Zm-2.2 5.3L21 21M7.5 10.5h6m-3-3v6"/></svg></span></a>
+<figcaption>在「语音」中设置识别服务和朗读声音</figcaption>
+</figure><figure>
+<a class="shot" href="img/inputs-zh.webp" aria-label="放大查看 · 检查当前型号的语音输入选项"><img decoding="async" loading="lazy" src="img/inputs-zh.webp" alt="检查当前型号的语音输入选项"><span><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M18 10.5a7.5 7.5 0 1 0-15 0 7.5 7.5 0 0 0 15 0Zm-2.2 5.3L21 21M7.5 10.5h6m-3-3v6"/></svg></span></a>
+<figcaption>检查当前型号的语音输入选项</figcaption>
+</figure></div>
+<div class="arrows" hidden><button type="button" aria-label="上一张" class="prev"><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="m15 6-6 6 6 6"/></svg></button><output aria-live="polite">1 / 4</output><button type="button" aria-label="下一张" class="next"><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="m9 6 6 6-6 6"/></svg></button></div></div></div>
+</section>
+<section id="siri" data-keywords="Siri 口令 快捷指令 锁屏 通话 后台 通知 语音审批 我在听 问栈屿 Shortcuts voice approval locked notifications" aria-labelledby="h-siri">
+<h2 id="h-siri"><span>07</span>用 Siri 唤起伙伴<a href="#siri" aria-label="用 Siri 唤起伙伴" class="anchor"><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M10 14a5 5 0 0 0 7 0l3-3a5 5 0 0 0-7-7l-2 2m3 4a5 5 0 0 0-7 0l-3 3a5 5 0 0 0 7 7l2-2"/></svg></a></h2>
+<p class="intro">先说唤起口令，听到伙伴接通后再说问题。这样能减少 Siri 把整句话当作天气查询或发信息的机会。</p>
+<div class="lesson"><div><ol><li><h3>先在解锁状态下设置</h3><p>打开 <strong>设置 → Siri 与伙伴</strong>，也可以从小屋的 <strong>…</strong> 进入。开启 Siri 入口，先在小屋试打一通电话，完成麦克风授权。</p></li>
+<li><h3>分两步说</h3><p>说 <strong>「嘿 Siri，问栈屿」</strong>，停一下。听到小屋说 <strong>「我在听」</strong>，再说「帮我看看旅行清单的进度」。其他语言请使用设置页显示的口令。</p></li>
+<li><h3>按需开启锁屏和通知</h3><p>需要锁屏接通时，开启 <strong>允许锁屏时在后台使用</strong>，在 iOS 允许实时活动。开启 <strong>连续对话</strong> 可继续追问。要接收任务提醒，开启 <strong>同步回复和审批通知</strong> 并允许系统通知。</p></li>
+<li><h3>处理待审批的操作</h3><p>开启 <strong>语音审批</strong> 后说「嘿 Siri，处理栈屿审批」。解锁，听清操作再说「允许一次」或「拒绝」。敏感或较长的请求请在手机上检查。</p></li></ol><aside class="tip"><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12a9 9 0 1 1-18 0 9 9 0 0 1 18 0ZM12 11v5m0-9v.4"/></svg><p>锁屏时附近的人可能发出指令或听到回复。每次唤起最多可在后台运行 10 分钟，iOS 可能提前暂停。可在锁屏实时活动里挂断。</p></aside></div><div class="gallery" aria-label="操作截图" role="group">
+<div class="slides"><figure>
+<a class="shot" href="img/siri-zh.webp" aria-label="放大查看 · 口令、锁屏使用和语音审批都在这一页"><img decoding="async" loading="lazy" src="img/siri-zh.webp" alt="口令、锁屏使用和语音审批都在这一页"><span><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M18 10.5a7.5 7.5 0 1 0-15 0 7.5 7.5 0 0 0 15 0Zm-2.2 5.3L21 21M7.5 10.5h6m-3-3v6"/></svg></span></a>
+<figcaption>口令、锁屏使用和语音审批都在这一页</figcaption>
+</figure><figure>
+<a class="shot" href="img/settings-zh.webp" aria-label="放大查看 · 从设置首页进入「Siri 与伙伴」"><img decoding="async" loading="lazy" src="img/settings-zh.webp" alt="从设置首页进入「Siri 与伙伴」"><span><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M18 10.5a7.5 7.5 0 1 0-15 0 7.5 7.5 0 0 0 15 0Zm-2.2 5.3L21 21M7.5 10.5h6m-3-3v6"/></svg></span></a>
+<figcaption>从设置首页进入「Siri 与伙伴」</figcaption>
+</figure></div>
+<div class="arrows" hidden><button type="button" aria-label="上一张" class="prev"><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="m15 6-6 6 6 6"/></svg></button><output aria-live="polite">1 / 2</output><button type="button" aria-label="下一张" class="next"><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="m9 6 6 6-6 6"/></svg></button></div></div></div>
+</section>
+<section id="permissions" data-keywords="审批 授权 拒绝 允许一次 完全权限 仅可查看 文件 只读 安全 privacy permission read only workspace write full access confirmation approval" aria-labelledby="h-permissions">
+<h2 id="h-permissions"><span>08</span>决定哪些操作需要确认<a href="#permissions" aria-label="决定哪些操作需要确认" class="anchor"><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M10 14a5 5 0 0 0 7 0l3-3a5 5 0 0 0-7-7l-2 2m3 4a5 5 0 0 0-7 0l-3 3a5 5 0 0 0 7 7l2-2"/></svg></a></h2>
+<p class="intro">打开 <strong>设置 → 权限</strong>。上方设置新对话的默认权限，下方单独设置伙伴小屋。小屋 <strong>… → 权限</strong> 和这里的伙伴设置同步。</p>
+<div class="lesson"><div><ol><li><h3>阅读资料，选「仅可查看」</h3><p>适合先看项目结构、解释代码或汇总进度。要修改文件时再调整权限。</p></li>
+<li><h3>做应用，选「工作区内修改」</h3><p>允许在项目目录内写文件，越界操作需要确认。看到审批卡片时，点 <strong>详情</strong> 核对路径、操作和范围。拿不准就拒绝，先让 AI 解释。</p></li>
+<li><h3>谨慎使用「完全权限」</h3><p>开启后可以直接运行命令和修改文件。伙伴还可以直接创建项目、新建对话和派发任务。目标对话里的操作仍受它自己的权限约束。</p></li></ol><aside class="tip"><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12a9 9 0 1 1-18 0 9 9 0 0 1 18 0ZM12 11v5m0-9v.4"/></svg><p>分享截图前遮住密钥、私人文件、地址等信息。发送给 AI 的消息、附件和相关上下文会由你选择的服务商处理。</p></aside></div><div class="gallery" aria-label="操作截图" role="group">
+<div class="slides"><figure>
+<a class="shot" href="img/permission-zh.webp" aria-label="放大查看 · 新对话和伙伴小屋分别设置权限"><img decoding="async" loading="lazy" src="img/permission-zh.webp" alt="新对话和伙伴小屋分别设置权限"><span><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M18 10.5a7.5 7.5 0 1 0-15 0 7.5 7.5 0 0 0 15 0Zm-2.2 5.3L21 21M7.5 10.5h6m-3-3v6"/></svg></span></a>
+<figcaption>新对话和伙伴小屋分别设置权限</figcaption>
+</figure><figure>
+<a class="shot" href="img/approval.webp" aria-label="放大查看 · 定时任务的审批示例，请先核对时间和内容"><img decoding="async" loading="lazy" src="img/approval.webp" alt="定时任务的审批示例，请先核对时间和内容"><span><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M18 10.5a7.5 7.5 0 1 0-15 0 7.5 7.5 0 0 0 15 0Zm-2.2 5.3L21 21M7.5 10.5h6m-3-3v6"/></svg></span></a>
+<figcaption>定时任务的审批示例，请先核对时间和内容</figcaption>
+</figure></div>
+<div class="arrows" hidden><button type="button" aria-label="上一张" class="prev"><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="m15 6-6 6 6 6"/></svg></button><output aria-live="polite">1 / 2</output><button type="button" aria-label="下一张" class="next"><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="m9 6 6 6-6 6"/></svg></button></div></div></div>
+</section>
+<section id="widgets" data-keywords="widget 小组件 桌面 伙伴小屋 常用应用 四宫格 入口 home screen favorites" aria-labelledby="h-widgets">
+<h2 id="h-widgets"><span>09</span>把伙伴和应用放到桌面<a href="#widgets" aria-label="把伙伴和应用放到桌面" class="anchor"><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M10 14a5 5 0 0 0 7 0l3-3a5 5 0 0 0-7-7l-2 2m3 4a5 5 0 0 0-7 0l-3 3a5 5 0 0 0 7 7l2-2"/></svg></a></h2>
+<p class="intro">想一眼看到伙伴动态，或快速打开常用的沙箱应用，可以在 iPhone 主屏幕添加栈屿小组件。</p>
+<div class="lesson"><div><ol><li><h3>找到栈屿</h3><p>长按主屏幕空白处，点 <strong>编辑 → 添加小组件</strong>，搜索「栈屿」。</p></li>
+<li><h3>添加伙伴小屋</h3><p>滑到 <strong>伙伴小屋</strong>，选尺寸并添加。点小组件进入房间。横向款还可以点三个小图标，和伙伴互动。</p></li>
+<li><h3>设置常用应用</h3><p>选 <strong>沙箱常用应用</strong> 并添加，长按小组件，点 <strong>编辑小组件</strong>。在四个位置选好应用，回到桌面就可点图标打开。</p></li></ol><aside class="tip"><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12a9 9 0 1 1-18 0 9 9 0 0 1 18 0ZM12 11v5m0-9v.4"/></svg><p>找不到刚做的应用？先回<a href="#sandbox">沙箱桌面</a>确认它已发布、能打开，再回来编辑小组件。</p></aside></div><div class="gallery" aria-label="操作截图" role="group">
+<div class="slides"><figure>
+<a class="shot" href="img/widget.webp" aria-label="放大查看 · 横向伙伴小组件和三个互动按钮"><img decoding="async" loading="lazy" src="img/widget.webp" alt="横向伙伴小组件和三个互动按钮"><span><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M18 10.5a7.5 7.5 0 1 0-15 0 7.5 7.5 0 0 0 15 0Zm-2.2 5.3L21 21M7.5 10.5h6m-3-3v6"/></svg></span></a>
+<figcaption>横向伙伴小组件和三个互动按钮</figcaption>
+</figure><figure>
+<a class="shot" href="img/favorites.webp" aria-label="放大查看 · 编辑小组件，选择四个常用应用"><img decoding="async" loading="lazy" src="img/favorites.webp" alt="编辑小组件，选择四个常用应用"><span><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M18 10.5a7.5 7.5 0 1 0-15 0 7.5 7.5 0 0 0 15 0Zm-2.2 5.3L21 21M7.5 10.5h6m-3-3v6"/></svg></span></a>
+<figcaption>编辑小组件，选择四个常用应用</figcaption>
+</figure></div>
+<div class="arrows" hidden><button type="button" aria-label="上一张" class="prev"><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="m15 6-6 6 6 6"/></svg></button><output aria-live="polite">1 / 2</output><button type="button" aria-label="下一张" class="next"><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="m9 6 6 6-6 6"/></svg></button></div></div></div>
+</section>
+<section id="faq" aria-labelledby="faqtitle">
+<h2 id="faqtitle"><span>10</span>常见问题<a href="#faq" aria-label="FAQ" class="anchor"><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M10 14a5 5 0 0 0 7 0l3-3a5 5 0 0 0-7-7l-2 2m3 4a5 5 0 0 0-7 0l-3 3a5 5 0 0 0 7 7l2-2"/></svg></a></h2>
+<details id="api-key"><summary>在哪里获取 API Key？<svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M12 5v14"/></svg></summary><p>在模型服务商的开发者平台找到 API Keys，按提示创建并复制密钥。回到栈屿的<a href="#connect">模型设置</a>，选相同的服务商再粘贴。DeepSeek 渠道也可以按页面提示登录。只有聊天账号时，先向服务商确认是否已开通 API 服务。 <a href="#api-key" aria-label="本题链接" class="anchor"><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M10 14a5 5 0 0 0 7 0l3-3a5 5 0 0 0-7-7l-2 2m3 4a5 5 0 0 0-7 0l-3 3a5 5 0 0 0 7 7l2-2"/></svg></a></p></details>
+<details id="default"><summary>每次新建对话都要选模型吗？<svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M12 5v14"/></svg></summary><p>在 <strong>设置 → 模型</strong> 里查看新对话的默认选项。选 <strong>沿用上次</strong> 可以延续上次的选择。要一直使用同一个型号，选 <strong>固定默认</strong>，再点 <strong>选择模型</strong>。已打开的对话和单独设置的通话模型不受影响。 <a href="#default" aria-label="本题链接" class="anchor"><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M10 14a5 5 0 0 0 7 0l3-3a5 5 0 0 0-7-7l-2 2m3 4a5 5 0 0 0-7 0l-3 3a5 5 0 0 0 7 7l2-2"/></svg></a></p></details>
+<details id="tasks"><summary>如何让伙伴把任务交给另一个项目？<svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M12 5v14"/></svg></summary><p>说清项目名、目标对话和任务。例如「在旅行清单项目原来的对话里，请它增加按类别筛选，保留已有清单」。先确认伙伴选对了项目，遇到同名项目时补充目录。交给项目后，可以回到那段对话核对进度和审批。 <a href="#tasks" aria-label="本题链接" class="anchor"><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M10 14a5 5 0 0 0 7 0l3-3a5 5 0 0 0-7-7l-2 2m3 4a5 5 0 0 0-7 0l-3 3a5 5 0 0 0 7 7l2-2"/></svg></a></p></details>
+<details id="no-reply"><summary>填了密钥，为什么没有回复？<svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M12 5v14"/></svg></summary><p>先检查侧边栏的本机状态和网络，再回<a href="#connect">模型设置</a>检查渠道和所选型号。401 常见于凭据无效，403 可能表示没有访问权限。请在服务商后台核对密钥、可用模型和 API 额度。排查时不要把密钥发给别人。 <a href="#no-reply" aria-label="本题链接" class="anchor"><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M10 14a5 5 0 0 0 7 0l3-3a5 5 0 0 0-7-7l-2 2m3 4a5 5 0 0 0-7 0l-3 3a5 5 0 0 0 7 7l2-2"/></svg></a></p></details>
+<details id="rate-limit"><summary>提示「请求太频繁」或 429 怎么办？<svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M12 5v14"/></svg></summary><p>先停下重试。检查服务商的每分钟和每日限额。文字能回复、朗读失败时，单独检查语音合成模型。根据提示等额度恢复，或在<a href="#voice">语音设置</a>临时改用系统声音。 <a href="#rate-limit" aria-label="本题链接" class="anchor"><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M10 14a5 5 0 0 0 7 0l3-3a5 5 0 0 0-7-7l-2 2m3 4a5 5 0 0 0-7 0l-3 3a5 5 0 0 0 7 7l2-2"/></svg></a></p></details>
+<details id="missing-audio"><summary>为什么只有麦克风，没有原声或实时模型？<svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M12 5v14"/></svg></summary><p>麦克风用于转写。能直接接收录音的型号启用语音输入后才会显示波形。要边听边说，还需有可用的全双工型号。检查<a href="#voice">通话模型</a>和对应官方渠道的访问权限。 <a href="#missing-audio" aria-label="本题链接" class="anchor"><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M10 14a5 5 0 0 0 7 0l3-3a5 5 0 0 0-7-7l-2 2m3 4a5 5 0 0 0-7 0l-3 3a5 5 0 0 0 7 7l2-2"/></svg></a></p></details>
+<details id="siri-help"><summary>Siri 唤起后没声音，怎么办？<svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M12 5v14"/></svg></summary><p>先解锁，在小屋点电话测试。若手动可以接通，再检查<a href="#siri">锁屏使用和实时活动</a>，确认音量及蓝牙输出。说完短口令后等接通，别连续唤起。仍未接通时，打开小屋查看提示。 <a href="#siri-help" aria-label="本题链接" class="anchor"><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M10 14a5 5 0 0 0 7 0l3-3a5 5 0 0 0-7-7l-2 2m3 4a5 5 0 0 0-7 0l-3 3a5 5 0 0 0 7 7l2-2"/></svg></a></p></details>
+<details id="waiting"><summary>任务停在「待确认」，或已经挂断还在运行？<svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M12 5v14"/></svg></summary><p>打开执行任务的那段对话，查看<a href="#permissions">审批卡片</a>。如果由伙伴把任务派给了项目，请打开项目对话。确认后任务才能继续，不需要时可以拒绝或停止。 <a href="#waiting" aria-label="本题链接" class="anchor"><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M10 14a5 5 0 0 0 7 0l3-3a5 5 0 0 0-7-7l-2 2m3 4a5 5 0 0 0-7 0l-3 3a5 5 0 0 0 7 7l2-2"/></svg></a></p></details>
+<details id="compact"><summary>出现「对话太长」或 /compact 怎么办？<svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M12 5v14"/></svg></summary><p>在普通对话中单独发送 /compact，让模型整理上下文。仍失败时，记下项目目录、当前进度和下一步，在<a href="#workspace">同一工作区</a>新建对话并说明这些信息。新对话可继续用项目文件，需要你补充之前讨论的要求。 <a href="#compact" aria-label="本题链接" class="anchor"><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M10 14a5 5 0 0 0 7 0l3-3a5 5 0 0 0-7-7l-2 2m3 4a5 5 0 0 0-7 0l-3 3a5 5 0 0 0 7 7l2-2"/></svg></a></p></details>
+<details id="find-project"><summary>换了对话，怎么找回之前的项目？<svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M12 5v14"/></svg></summary><p>先确认选择的是原来的主机，再从侧边栏切到 <strong>全部对话</strong>，按标题搜索。工作区被移除后，可以重新添加原文件夹。如果是在小屋里聊天，点左上角的历史按钮。 <a href="#find-project" aria-label="本题链接" class="anchor"><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M10 14a5 5 0 0 0 7 0l3-3a5 5 0 0 0-7-7l-2 2m3 4a5 5 0 0 0-7 0l-3 3a5 5 0 0 0 7 7l2-2"/></svg></a></p></details>
+</section>
+<aside id="support">
+<h2>还需要帮助？</h2>
+<p>请附上设备型号、iOS 和栈屿版本、复现步骤，以及你看到的错误提示。GitHub 问题是公开的，提交前请遮住密钥、账号和私人内容。</p>
+<a href="https://github.com/MagicalQinZhe/StackIsle/issues">在 GitHub 提交问题<svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7M7 7h10v10"/></svg></a>
+</aside>
+<p class="note">截图使用演示数据。可用功能、模型和界面会因版本、主机和账号而异。</p>
+</main></div>
+<footer><div class="frame"><a href="../">StackIsle · 栈屿</a><a href="https://apps.apple.com/app/id6841037672">App Store <svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7M7 7h10v10"/></svg></a><a href="../privacy.html#zh">隐私政策</a><a href="#top">回到顶部<svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 19V5m-6 6 6-6 6 6"/></svg></a></div></footer>
+<dialog aria-label="放大截图"><button type="button" aria-label="关闭" class="close"><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="m6 6 12 12M6 18 18 6"/></svg></button><img alt=""><p aria-live="polite"></p>
+<div class="arrows"><button type="button" aria-label="上一张" class="prev"><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="m15 6-6 6 6 6"/></svg></button><output></output><button type="button" aria-label="下一张" class="next"><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="m9 6 6 6-6 6"/></svg></button></div></dialog>
+</body></html>
