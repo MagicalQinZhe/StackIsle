@@ -232,3 +232,15 @@ dialog .arrows button:hover{background:#ffffff40}
   dialog .arrows{gap:6px;flex-direction:column}
 }
 @media print{.shot{height:auto}}
+
+h1 small{display:inline-block;vertical-align:.28em;color:#a8f3df;font-size:.44em;line-height:1.6;letter-spacing:0;border:1px solid #a8f3df73;border-radius:.5em;padding-inline:.46em}
+@media(min-width:901px){
+  #toc a{padding-block:7px}
+  #toc strong:not(:first-child){margin-top:16px}
+  .gallery{position:sticky;top:calc(var(--bar) + 32px)}
+}
+@media(max-width:690px){
+  .hero h1{width:75%;text-wrap:balance}
+  .hero .popular{max-width:100%}
+}
+@media print{.gallery{position:static}}

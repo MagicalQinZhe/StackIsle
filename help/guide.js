@@ -64,8 +64,13 @@
   const normalize = s => s.normalize('NFKC').toLowerCase().replace(/\s+/g,' ').trim();
   const entries = all('main section:not(#faq), details').map(node => {
     const title = node.querySelector('summary')?.textContent || node.querySelector('h2').childNodes[1].textContent;
-    return {id:node.id,title,heading:normalize(title),body:normalize(node.textContent + ' ' + (node.dataset.keywords || ''))};
+    const nav = links.find(link => link.hash === '#' + node.id)?.lastChild.textContent || '';
+    const heading = normalize(title + ' ' + nav);
+    return {id:node.id,title,heading,body:normalize(heading + ' ' + node.textContent + ' ' + (node.dataset.keywords || ''))};
   });
+  // Keep the PR abbreviation distinct from prefixes such as “project” and “preview”.
+  const includes = (text, term) => term === 'pr' ? /\bpr(s)?\b/.test(text) : text.includes(term);
+  const score = (entry, q) => entry.id === q ? 2 : Number(includes(entry.heading, q));
 
   function search() {
     results.replaceChildren();
@@ -73,8 +78,8 @@
     results.hidden = !q;
     if (!q) return;
     const tokens = q.split(' ');
-    const matches = entries.filter(e => tokens.every(token => e.body.includes(token)));
-    matches.sort((a,b) => Number(b.heading.includes(q))-Number(a.heading.includes(q)));
+    const matches = entries.filter(e => tokens.every(token => includes(e.body, token)));
+    matches.sort((a,b) => score(b,q)-score(a,q));
     for (const item of matches) {
       const link = document.createElement('a');
       link.href = '#' + item.id;
