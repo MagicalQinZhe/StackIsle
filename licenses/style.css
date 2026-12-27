@@ -79,6 +79,7 @@ pre{font: .9rem/1.65 ui-monospace,SFMono-Regular,Consolas,monospace;white-space:
   .sub{font-size:.815rem}
   .icon{width:36px;height:36px;border-radius:10px}
   .titlebar,#reader{padding:16px}
+  pre{white-space:pre-line;font:inherit;line-height:1.6}
   .search{height:50px;padding:0 14px}
   .list{padding-top:48px}
 }
