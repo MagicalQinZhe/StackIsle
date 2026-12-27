@@ -29,9 +29,6 @@ function labels(group) {
     aot: ['Linux AOT',
       text('预编译组件的许可标识、源码和文件路径', 'License identifiers, source references and file paths'),
       'M5 5h14v14H5zM9 9h6v6H9zM9 2v3m6-3v3M9 19v3m6-3v3M2 9h3m-3 6h3m14-6h3m-3 6h3'],
-    swift: [text('独立 Swift 版', 'Standalone Swift edition'),
-      text('单独构建的 iOS 原生版所用的 Swift 软件包', 'Swift packages for the separately built native app'),
-      'm7 6-5 6 5 6M17 6l5 6-5 6M14 4l-4 16'],
     upstream: [text('上游声明与素材授权', 'Upstream notices and artwork'),
       text('DSH Go 的原始说明，涵盖其他平台和品牌使用条款', 'DSH Go documentation covering other platforms and brand terms'),
       'M5 3h9l5 5v13H5zM14 3v6h5M9 13h6m-6 4h6']
@@ -159,7 +156,7 @@ async function load() {
   try {
     const catalog = await json('catalog.json');
     $('#version').textContent = catalog.version;
-    groups = catalog.groups;
+    groups = catalog.groups.filter(group => labels(group));
     input.disabled = false;
     render();
   } catch {
